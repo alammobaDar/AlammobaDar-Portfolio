@@ -1,1 +1,156 @@
-@media(max-width:800px){.topbar{height:72px}.menu-toggle{display:flex;flex-direction:column;gap:5px;border:0;background:transparent;padding:10px;cursor:pointer}.menu-toggle span{width:22px;height:1px;background:var(--text)}.nav{display:none;position:absolute;top:72px;left:0;right:0;z-index:10;padding:20px 28px 25px;background:#17211d;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:20px}.nav.open{display:flex}.hero{grid-template-columns:1fr;gap:30px;padding-top:75px}.hero-visual{min-height:370px}.about-section,.skills-section,.experience-section{grid-template-columns:1fr;gap:35px;padding-top:80px;padding-bottom:80px}.projects-heading{align-items:flex-start;flex-direction:column;gap:20px}.projects-heading .section-intro{max-width:500px}.project-main{grid-template-columns:1fr;gap:25px}.project-aside{padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:17px}.contact-section{padding-top:80px;padding-bottom:80px}}@media(max-width:520px){.section{padding-left:22px;padding-right:22px}.topbar{padding:0 22px}.hero{padding-top:65px;padding-bottom:70px}.hero h1{font-size:48px}.hero-description{font-size:14px}.hero-meta{flex-wrap:wrap;gap:9px;margin-top:38px;font-size:9px}.hero-visual{min-height:310px}.terminal-card{width:95%}.terminal-code{font-size:10px}.orbit-one{width:330px;height:210px}.orbit-two{width:360px;height:260px}.chip-one{right:-4px}.chip-two{left:-4px}.about-facts{gap:20px;flex-wrap:wrap}.about-facts strong{font-size:16px}.project-card{padding:25px 0}.project-main h3{font-size:26px}.timeline-item{grid-template-columns:1fr;gap:6px}.footer{padding:24px 22px;gap:16px;align-items:flex-start;flex-wrap:wrap}.footer>span{order:3;width:100%}.contact-section{padding-left:22px;padding-right:22px}.ticker-track{gap:22px}}
+@media (max-width: 800px) {
+  .topbar {
+    height: 72px;
+  }
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border: 0;
+    background: transparent;
+    padding: 10px;
+    cursor: pointer;
+  }
+  .menu-toggle span {
+    width: 22px;
+    height: 1px;
+    background: var(--text);
+  }
+  .nav {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    padding: 20px 28px 25px;
+    background: #17211d;
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .nav.open {
+    display: flex;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding-top: 75px;
+  }
+  .hero-visual {
+    min-height: 370px;
+  }
+  .about-section,
+  .skills-section,
+  .experience-section {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  .projects-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .projects-heading .section-intro {
+    max-width: 500px;
+  }
+  .project-main {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .project-aside {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding-top: 17px;
+  }
+  .contact-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+}
+@media (max-width: 520px) {
+  .section {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+  .topbar {
+    padding: 0 22px;
+  }
+  .hero {
+    padding-top: 65px;
+    padding-bottom: 70px;
+  }
+  .hero h1 {
+    font-size: 48px;
+  }
+  .hero-description {
+    font-size: 14px;
+  }
+  .hero-meta {
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 38px;
+    font-size: 9px;
+  }
+  .hero-visual {
+    min-height: 310px;
+  }
+  .terminal-card {
+    width: 95%;
+  }
+  .terminal-code {
+    font-size: 10px;
+  }
+  .orbit-one {
+    width: 330px;
+    height: 210px;
+  }
+  .orbit-two {
+    width: 360px;
+    height: 260px;
+  }
+  .chip-one {
+    right: -4px;
+  }
+  .chip-two {
+    left: -4px;
+  }
+  .about-facts {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .about-facts strong {
+    font-size: 16px;
+  }
+  .project-card {
+    padding: 25px 0;
+  }
+  .project-main h3 {
+    font-size: 26px;
+  }
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .footer {
+    padding: 24px 22px;
+    gap: 16px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .footer > span {
+    order: 3;
+    width: 100%;
+  }
+  .contact-section {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+  .ticker-track {
+    gap: 22px;
+  }
+}
